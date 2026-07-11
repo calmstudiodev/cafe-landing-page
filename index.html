@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Taza Café</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <span class="leaf">⌁</span>
+        <h2>La Taza</h2>
+        <p>CAFÉ</p>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="visit-btn">📍 Visit Us</a>
+        <button class="theme-btn" id="themeBtn">☀️</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="tagline">Medellín, Colombia</p>
+      <h1>Crafted Coffee.<br><span>Perfect Moments.</span></h1>
+      <div class="wave"></div>
+      <p class="hero-text">
+        Freshly brewed coffee, handcrafted drinks and warm moments made for every day.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn primary">☕ View Menu</a>
+        <a href="#about" class="btn secondary">About Us</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="./taza.png" alt="La Taza Café tropical portrait"
+    </div>
+  </section>
+
+  <section class="features-bar">
+    <div class="feature">
+      <span>🌿</span>
+      <div>
+        <h3>Premium Beans</h3>
+        <p>Sourced from the best coffee regions.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <span>🌺</span>
+      <div>
+        <h3>Handcrafted</h3>
+        <p>Made with passion and precision.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <span>☕</span>
+      <div>
+        <h3>Fresh Daily</h3>
+        <p>Brewed fresh every day for you.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <span>♡</span>
+      <div>
+        <h3>Made with Love</h3>
+        <p>Because every cup matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu section" id="menu">
+    <p class="section-tag">Our Menu</p>
+    <h2>Explore Our Favorites</h2>
+    <div class="wave center"></div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-category="coffee">☕ Coffee</button>
+      <button class="tab-btn" data-category="cold">❄️ Cold Drinks</button>
+      <button class="tab-btn" data-category="dessert">🍰 Desserts</button>
+    </div>
+
+    <div class="cards" id="menuCards"></div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="about-img"></div>
+
+    <div class="about-content">
+      <p class="section-tag">About Us</p>
+      <h2>More Than Just Coffee</h2>
+      <p>
+        La Taza is a cozy coffee shop inspired by the warmth, colors and tropical soul of Colombia.
+        Every cup is prepared with care, passion and quality.
+      </p>
+
+      <div class="badges">
+        <span>☕ Premium Beans</span>
+        <span>🌱 Organic Ingredients</span>
+        <span>🚚 Fast Service</span>
+        <span>❤️ Made With Passion</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery section">
+    <p class="section-tag">Gallery</p>
+    <h2>Coffee Moments</h2>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Coffee">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Coffee shop">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80" alt="Coffee cup">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" alt="Cafe">
+    </div>
+  </section>
+
+  <section class="reviews section" id="reviews">
+    <p class="section-tag">Reviews</p>
+    <h2>What Customers Say</h2>
+
+    <div class="review-boxes">
+      <div class="review">
+        <p>★★★★★</p>
+        <h3>Best coffee in town.</h3>
+        <span>— Emily Carter</span>
+      </div>
+
+      <div class="review">
+        <p>★★★★★</p>
+        <h3>Amazing atmosphere and perfect espresso.</h3>
+        <span>— Daniel Brooks</span>
+      </div>
+
+      <div class="review">
+        <p>★★★★★</p>
+        <h3>Warm, modern and delicious.</h3>
+        <span>— Sophia Miller</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="contact-info">
+      <p class="section-tag">Contact</p>
+      <h2>Visit La Taza</h2>
+      <p>📍 Carrera 43A #10-27</p>
+      <p>El Poblado, Medellín, Antioquia</p>
+      <p>📞 +57 300 482 7619</p>
+      <p>✉️ hello@lataza.com</p>
+      <p>⏰ Mon - Sun: 08:00 - 22:00</p>
+    </div>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-logo">
+      <h3>La Taza</h3>
+      <p>CAFÉ</p>
+    </div>
+    <p>Fresh coffee. Warm moments. Premium taste.</p>
+    <p>© 2026 La Taza Café. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
